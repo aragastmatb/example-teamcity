@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vcs-root xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" uuid="b8a7ac8b-fd21-404e-a2f1-98eef072a93a" type="jetbrains.git" xsi:noNamespaceSchemaLocation="https://www.jetbrains.com/teamcity/schemas/2025.3/project-config.xsd">
+  <name>https://github.com/SvetlanaRom/example-teamcity#refs/heads/master</name>
+  <param name="authMethod" value="ACCESS_TOKEN" />
+  <param name="branch" value="refs/heads/master" />
+  <param name="ignoreKnownHosts" value="true" />
+  <param name="submoduleCheckout" value="CHECKOUT" />
+  <param name="teamcity:branchSpec" value="refs/heads/*" />
+  <param name="tokenId" value="tc_token_id:CID_e89213e637850836c6c75c70c8b969d2:-1:ea91425c-ea2d-4473-9605-7f70334e0c80" />
+  <param name="tokenType" value="refreshable" />
+  <param name="url" value="https://github.com/SvetlanaRom/example-teamcity" />
+  <param name="useAlternates" value="AUTO" />
+  <param name="username" value="oauth2" />
+</vcs-root>
+

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" uuid="6731e7ae-a004-438f-8a34-2419050aa03d" xsi:noNamespaceSchemaLocation="https://www.jetbrains.com/teamcity/schemas/2025.3/project-config.xsd">
+  <name>netology</name>
+  <project-extensions>
+    <extension id="PROJECT_EXT_2" type="OAuthProvider">
+      <parameters>
+        <param name="connectionSubtype" value="gitHubApp" />
+        <param name="displayName" value="Team-City-Netology" />
+        <param name="gitHubApp.appId" value="6086887" />
+        <param name="gitHubApp.clientId" value="Iv23liUBpiVbmvGMiS5E" />
+        <param name="gitHubApp.ownerUrl" value="https://github.com/SvetlanaRom" />
+        <param name="providerType" value="GitHubApp" />
+        <param name="secure:gitHubApp.clientSecret" value="credentialsJSON:73b0323d-2c8b-4e62-811b-06e3deb4b6bb" />
+        <param name="secure:gitHubApp.privateKey" value="credentialsJSON:ccd5633b-7c4d-417c-a1ed-e099f29914c5" />
+        <param name="useUniqueRedirect" value="true" />
+      </parameters>
+    </extension>
+    <extension id="PROJECT_EXT_3" type="versionedSettings">
+      <parameters>
+        <param name="buildSettings" value="PREFER_VCS" />
+        <param name="credentialsStorageType" value="credentialsJSON" />
+        <param name="enabled" value="true" />
+        <param name="ignoreChangesInDependenciesAndVcsSettings" value="false" />
+        <param name="rootId" value="Netology_HttpsGithubComSvetlanaRomExampleTeamcityRefsHeadsMaster" />
+        <param name="showChanges" value="false" />
+      </parameters>
+    </extension>
+  </project-extensions>
+</project>
+
